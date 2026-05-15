@@ -2,7 +2,7 @@
 
 from .agent import author_comp_brief, offline_brief
 from .core import build_comp_pack, compute_qoq_yoy, normalize_peers
-from .schema import CompPack, KPI, KPIDeltas, PeerCompany
+from .schema import KPI, CompPack, KPIDeltas, PeerCompany
 
 __version__ = "0.1.0"
 
