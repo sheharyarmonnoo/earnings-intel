@@ -1,0 +1,34 @@
+{
+  "peers": [
+    {
+      "ticker": "AAPL", "name": "Apple Inc.",
+      "series": [
+        {"ticker": "AAPL", "period": "2025Q1", "revenue": 119575, "gross_profit": 54243, "operating_income": 36016, "net_income": 33916, "fcf": 28200},
+        {"ticker": "AAPL", "period": "2025Q2", "revenue": 90753,  "gross_profit": 42583, "operating_income": 27944, "net_income": 23636, "fcf": 24300},
+        {"ticker": "AAPL", "period": "2025Q3", "revenue": 85777,  "gross_profit": 39678, "operating_income": 25352, "net_income": 21448, "fcf": 23700},
+        {"ticker": "AAPL", "period": "2025Q4", "revenue": 94930,  "gross_profit": 44520, "operating_income": 29551, "net_income": 22956, "fcf": 26800},
+        {"ticker": "AAPL", "period": "2026Q1", "revenue": 124300, "gross_profit": 58444, "operating_income": 39891, "net_income": 36330, "fcf": 30200}
+      ]
+    },
+    {
+      "ticker": "MSFT", "name": "Microsoft Corp.",
+      "series": [
+        {"ticker": "MSFT", "period": "2025Q1", "revenue": 62020, "gross_profit": 42400, "operating_income": 27032, "net_income": 21939, "fcf": 18500},
+        {"ticker": "MSFT", "period": "2025Q2", "revenue": 61858, "gross_profit": 42390, "operating_income": 27580, "net_income": 21939, "fcf": 19900},
+        {"ticker": "MSFT", "period": "2025Q3", "revenue": 65585, "gross_profit": 45486, "operating_income": 30552, "net_income": 24667, "fcf": 22200},
+        {"ticker": "MSFT", "period": "2025Q4", "revenue": 64727, "gross_profit": 45336, "operating_income": 31653, "net_income": 24108, "fcf": 19300},
+        {"ticker": "MSFT", "period": "2026Q1", "revenue": 69632, "gross_profit": 48400, "operating_income": 32200, "net_income": 25800, "fcf": 23100}
+      ]
+    },
+    {
+      "ticker": "GOOG", "name": "Alphabet Inc.",
+      "series": [
+        {"ticker": "GOOG", "period": "2025Q1", "revenue": 86310, "gross_profit": 50266, "operating_income": 25472, "net_income": 23662, "fcf": 16800},
+        {"ticker": "GOOG", "period": "2025Q2", "revenue": 84742, "gross_profit": 47977, "operating_income": 27425, "net_income": 23619, "fcf": 13700},
+        {"ticker": "GOOG", "period": "2025Q3", "revenue": 88268, "gross_profit": 51786, "operating_income": 28521, "net_income": 26301, "fcf": 17600},
+        {"ticker": "GOOG", "period": "2025Q4", "revenue": 96469, "gross_profit": 56497, "operating_income": 30972, "net_income": 26536, "fcf": 24800},
+        {"ticker": "GOOG", "period": "2026Q1", "revenue": 90234, "gross_profit": 53120, "operating_income": 28150, "net_income": 25140, "fcf": 19200}
+      ]
+    }
+  ]
+}
